@@ -1,0 +1,12 @@
+{
+  "Index": {
+    "title": "Report an issue in your neighborhood",
+    "cta": "Report a problem"
+  },
+  "Categories": {
+    "road": "Road",
+    "light": "Light",
+    "waste": "Waste",
+    "water": "Water"
+  }
+}

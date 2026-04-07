@@ -1,0 +1,12 @@
+{
+  "Index": {
+    "title": "Signalez un problème dans votre quartier",
+    "cta": "Signalez un problème"
+  },
+  "Categories": {
+    "road": "Route",
+    "light": "Éclairage",
+    "waste": "Déchets",
+    "water": "Eau"
+  }
+}
